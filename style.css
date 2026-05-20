@@ -1,0 +1,89 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+background-color: hsl(0, 0%, 8%);
+/* se copio de google font , font-family: "Inter", sans-serif;*/
+font-family: "Inter", sans-serif;
+}
+/* voy a crear el ancho del contenedor */
+.container{
+width: 380px;
+background-color: hsl(0, 0%, 12%);
+/* todo el contenido esta centrado */
+text-align: center;
+/* centramos el contenedor, arriba 50px auto*/
+margin: 50px auto;
+/*para alejarlo del marco de arriba usare paddy*/
+/* padding 30px arriba y 40 a los costados */
+padding: 30px 40px;
+/* para redondear las esquinas , border radius */
+border-radius: 10px;
+}
+
+/* stilos a la imagen */
+img{
+border-radius: 50%;
+/* para hacerlo pequeño de forma proporcional solo se pone ancho o alto pero solo uno  */
+width: 80%;
+/* para alejar a la imagen de h1 uso margin */
+margin-bottom: 20px;
+}
+/* para el nombre essica usaremos h1, el tipo de letra entraremos a fonts de google */
+h1{
+color: hsl(0, 0%, 100%);
+/* para tamaño y grosor de la letra,  */
+font-size: 25px;
+font-weight: 400;
+/* al h1 quiero botar del h2  */
+margin-bottom: 10px;
+}
+h2{
+color: hsl(75, 94%, 57%);
+font-size: 14px;
+/* ahora al h2 lo voy a alejar de este p */
+margin-bottom: 25px;
+}
+
+p{
+color: hsl(0, 0%, 64%);
+font-size: 14px;
+margin-bottom: 30px;
+}
+
+/* para quitar los puntos tipo numeracion */
+li{
+list-style: none;
+background-color: hsl(0, 0%, 20%);
+margin-bottom: 15px;
+color: hsl(0, 0%, 100%);
+font-size: 13px;
+font-weight: 600;
+/* para que la lista cresca padding */
+padding: 13px;
+border-radius: 5px;
+}
+
+/* para hacer que las pestañas o botones de card cambien de color amarillo fosforescente voy  a agrear una seudo clase, a que elemento a los botones nuestros botones son los "li" quiero que le ocurra cierto efecto es el efecto "hover" */
+/* se va afectuar las propiedades que estan dentro al pasar el cursor por encima */
+li:hover{
+background-color: hsl(75, 94%, 57%);    
+/* para color negro de la letra */
+color: black;
+}
+
+/*  NOTA: para guardar este  codigo en un repositorio como si fuera la nuve , buscar en google git, https://git-scm.com/ *
+instalar por windows, minuto : 01:52:23
+
+
+
+
+
+
+
+
+
+
